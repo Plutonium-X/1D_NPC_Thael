@@ -5,10 +5,8 @@ AUTHOR ~sergiond77@hotmail.com~
 VERSION ~v2.40~
 ALWAYS
 ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
-		ACTION_DEFINE_ARRAY ch_reload BEGIN
-		~setup.tra~
-		END
-		ACTION_DEFINE_ARRAY ch_noconvert BEGIN END
+		ACTION_DEFINE_ARRAY ch_reload BEGIN setup END
+		ACTION_DEFINE_ARRAY ch_noconvert BEGIN install END
 			LAF HANDLE_CHARSETS
 			INT_VAR
 			infer_charset = 1
@@ -55,8 +53,9 @@ LANGUAGE ~English (by Nightfarer)~
          ~english~
          ~thael/tra/english/setup.tra~			 
 
-LANGUAGE ~Schinese~
+LANGUAGE ~Simplified Chinese~
          ~schinese~
+		 ~thael/tra/schinese/install.tra~
          ~thael/tra/schinese/setup.tra~
 
 //////////////////////// END OF TRANSLATION SUPPORT /////////////////////
